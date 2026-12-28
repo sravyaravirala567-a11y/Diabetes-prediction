@@ -2,9 +2,7 @@ import streamlit as st
 import joblib
 import numpy as np
 
-# ==========================================
 # 1. PAGE CONFIGURATION
-# ==========================================
 
 st.set_page_config(
     page_title="Diabetes Risk Prediction",
@@ -12,19 +10,14 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
-
-# ==========================================
 # 2. LOAD TRAINED MODEL
-# ==========================================
+
 
 saved_data = joblib.load("diabetes_model.pkl")
 
 imputer = saved_data["imputer"]
 model = saved_data["model"]
-
-# ==========================================
 # 3. CUSTOM CSS
-# ==========================================
 
 st.markdown("""
 <style>
@@ -143,9 +136,7 @@ hr {
 </style>
 """, unsafe_allow_html=True)
 
-# ==========================================
 # 4. SIDEBAR MENU
-# ==========================================
 
 st.sidebar.title("🏥 Health Analytics")
 
@@ -167,9 +158,8 @@ st.sidebar.info(
     "Machine Learning Based Educational Project"
 )
 
-# ==========================================
 # 5. PREDICTION PAGE
-# ==========================================
+
 
 if page == "Prediction":
 
@@ -341,9 +331,7 @@ if page == "Prediction":
             "a clinically validated assessment of diabetes risk."
         )
 
-# ==========================================
 # 7. ABOUT PROJECT PAGE
-# ==========================================
 
 elif page == "About Project":
 
@@ -416,10 +404,7 @@ elif page == "About Project":
         "This project is for academic and educational demonstration only. "
         "It must not be used for medical diagnosis or treatment decisions."
     )
-
-# ==========================================
 # 8. FOOTER
-# ==========================================
 
 st.divider()
 
