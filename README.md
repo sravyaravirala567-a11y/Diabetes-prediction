@@ -1,4 +1,4 @@
-Diabetes Risk Prediction
+Diabetes Prediction
 
 Project Overview
 
