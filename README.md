@@ -54,4 +54,4 @@ This project is developed for educational purposes only. Predictions are based o
 
 Author
 
-B.Tech – Information Technology Student
+Ravirala Sravya
