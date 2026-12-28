@@ -1,4 +1,4 @@
-Diabetes Prediction
+Diabetes Risk Prediction
 
 Project Overview
 
@@ -46,12 +46,10 @@ Project Files
 
 Live Demo
 
-Paste your deployed Streamlit URL here.
+https://diabetes-prediction-eifryblp3oc7uejv7aw3hc.streamlit.app/
 
 Disclaimer
 
 This project is developed for educational purposes only. Predictions are based on a machine learning model and dataset labels. They are not medical diagnoses or a substitute for professional medical advice.
 
-Author
-
-Ravirala Sravya
+~ Ravirala Sravya| Information Technology
